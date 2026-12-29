@@ -1,0 +1,62 @@
+Project Title
+
+Student Academic Performance & Success Analysis Dashboard
+
+Background
+
+A school has collected academic and behavioral information about its students to better understand the factors that influence academic performance.
+
+You have been hired as a Data Analyst to analyze the student dataset and develop an interactive Power BI dashboard that provides management with useful insights for making academic decisions.
+
+The dataset contains information such as student ID, gender, study hours, attendance, sleep hours, parental education, internet access, extracurricular activities, part-time employment, previous grade, final examination score, and final grade.
+
+Create a dashboard that gives school management an overview of student performance.
+
+KPI Cards
+
+Include:
+
+Total Students
+Average Final Exam Score
+Average Attendance
+Average Study Time
+Average Sleep
+Pass Rate
+Failing Students
+
+
+Visuals
+
+1. Students by Final Grade
+
+Use a column/bar chart.
+
+2. Average Final Score by Gender
+
+Use a clustered column chart.
+
+
+3. Student Performance Distribution
+
+Show the number or percentage of students achieving each grade.
+
+4. Average Final Score vs Previous Grade
+
+Use a scatter chart or column chart to investigate whether previous performance is associated with final performance.
+
+
+Create a chart showing:
+
+Study Time → Average Final Exam Score
+
+Determine whether students who study more tend to achieve higher final scores.
+
+
+Attendance % → Final Exam Score
+
+Use a scatter chart.
+
+
+Sleep Hours → Average Final Exam Score
+
+Determine whether students with more sleep tend to perform better.
